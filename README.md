@@ -1,1 +1,1 @@
-# Retail-sales-analysis-SQL
+Developed a retail sales database and performed end-to-end data analysis using SQL. The project involved data cleaning, exploratory data analysis, and solving business problems such as identifying top customers, sales trends, category performance, and customer purchasing patterns using joins, aggregate functions, CTEs, and window functions.
